@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "id": "c5e7313c-0754-43d1-9126-eab41958dd45",
+      "name": "koku",
+      "email": "takebe.family2009@gmail.com",
+      "password": "scrypt:32768:8:1$bqCagY1qclNfOgLo$7d9996f7c04024828e914549eeaeec5c94f72d83941b0c69f2c4480d239bb83f09273b42fd7d561b69c2364f16966b5e2323b872a82d25f6407672baeb07fbfa",
+      "joined": "2026-04-06 17:50"
+    }
+  ],
+  "pages": {
+    "home": {
+      "title": "こぶぽてについて",
+      "content": "こぶぽてはいろいろなサバイバルができるよ"
+    },
+    "about": {
+      "title": "こぶぽて紹介サイト",
+      "content": "こぶぽて"
+    },
+    "contact": {
+      "title": "問い合わせはだんぼーるすけに",
+      "content": "俺は一切の責任を取らない"
+    }
+  },
+  "threads": [
+    {
+      "id": "b35f8b88",
+      "title": "こぶぽて",
+      "author": "koku",
+      "content": "できた",
+      "timestamp": "2026-04-06 17:51",
+      "replies": [
+        {
+          "id": "e8eff375",
+          "author": "koku",
+          "content": "ああああああああああああああああ",
+          "timestamp": "2026-04-06 17:51",
+          "media": []
+        },
+        {
+          "id": "621569f7",
+          "author": "koku",
+          "content": "は？お前なにいうとん",
+          "timestamp": "2026-04-06 17:51",
+          "media": []
+        }
+      ],
+      "media": [
+        {
+          "url": "/static/uploads/97dff626-df2.png",
+          "is_video": false
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": "95da8747",
+      "name": "koku",
+      "text": "aaa",
+      "timestamp": "2026-04-06 17:50"
+    }
+  ],
+  "discord": "https://discord.gg/your-invite-code"
+}
